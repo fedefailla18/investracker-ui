@@ -1,4 +1,4 @@
-# Importer Portfolio — Frontend
+# Investracker UI — Frontend
 
 React 18 + Redux Toolkit + Material UI 5 + TypeScript. See CLAUDE.md for in-repo conventions and development guidance.
 
